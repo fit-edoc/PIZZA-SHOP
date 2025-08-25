@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'logo';
+  src: url('./assets/fonts/briqusion.regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'head';
+  src: url('./assets/fonts/quttle.regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'caligraphy';
+  src: url('./assets/fonts/priestacy.regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@theme {
+  --font-custom: 'logo', sans-serif;
+  --font-custom:"head",sans-serif;
+   --font-custom:"caligraphy",sans-serif;
+}

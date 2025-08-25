@@ -1,0 +1,15 @@
+.half{
+  clip-path: polygon(50% 50%, 100% 20.6%, 100% 100%, 50% 100%, 0% 100%, 0% 20.6%);
+/* For older Safari */
+-webkit-clip-path: polygon(50% 50%, 100% 20.6%, 100% 100%, 50% 100%, 0% 100%, 0% 20.6%);
+}
+
+
+.card{
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+.footer{
+  clip-path: circle(100.0% at 52% 95%);
+
+}
